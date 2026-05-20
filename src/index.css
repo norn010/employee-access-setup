@@ -1,0 +1,49 @@
+:root {
+  --page: #f4f7f6;
+  --surface: #ffffff;
+  --ink: #17211f;
+  --label: #243f3a;
+  --muted: #64736f;
+  --line: #d7e3df;
+  --focus: #0c766c;
+  font-family:
+    "Segoe UI",
+    Tahoma,
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+  background: var(--page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--page);
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button:disabled,
+input:disabled,
+select:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+}
